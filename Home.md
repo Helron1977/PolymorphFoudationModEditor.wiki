@@ -1,4 +1,4 @@
-Welcome to the PolymorphFoudationModEditor wiki!
+
 !-- NewPage -->
 <html lang="fr">
 <head>
